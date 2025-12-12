@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "366940558258",
+    "project_id": "tugas-793ad",
+    "storage_bucket": "tugas-793ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:366940558258:android:66c84a58b7c326c3b80aab",
+        "android_client_info": {
+          "package_name": "com.example.portal_berita_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3O6gqTppHdjDrImzf0XfBtMFf08zy7-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
